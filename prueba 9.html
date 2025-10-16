@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MYRIENE - Ropa y Textiles de Otoño</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F9F5EF; /* Tono pergamino cálido */
+            background-image: url('https://www.transparenttextures.com/patterns/subtle-white-feathers.png'); /* Textura sutil */
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Estilo para el enlace de navegación activo - TEMA OTOÑO REFINADO */
+        .nav-link.active {
+            color: #854d0e; /* text-yellow-700 */
+            background-color: #fefce8; /* bg-yellow-50 */
+            font-weight: 700;
+        }
+        .mobile-nav-link.active {
+            color: #854d0e;
+            background-color: #fefce8;
+            font-weight: 700;
+        }
+        .page-content {
+            display: none;
+        }
+        .page-content.active {
+            display: block;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 15px -3px rgba(120, 80, 30, 0.1), 0 4px 6px -2px rgba(120, 80, 30, 0.05);
+        }
+    </style>
+</head>
+<body class="text-stone-800">
+
+    <header class="bg-[#F9F5EF]/80 backdrop-blur-sm shadow-md sticky top-0 z-50 border-b border-stone-200">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <a href="#" onclick="showPage('inicio'); return false;" class="block bg-[#F9F5EF] p-1 rounded-full shadow-sm">
+                        <!-- Logo -->
+                        <img src="https://i.postimg.cc/kg7KKpdn/Gemini-Generated-Image-myrdfbmyrdfbmyrd.png" alt="Logo de MYRIENE" class="h-12 w-12 rounded-full object-cover">
+                    </a>
+                    <h1 class="text-2xl font-bold text-stone-800 hidden sm:block">MYRIENE</h1>
+                </div>
+                <nav id="desktop-nav" class="hidden md:flex items-center space-x-2">
+                    <a href="#" onclick="showPage('inicio'); return false;" class="nav-link px-4 py-2 text-stone-600 font-semibold hover:bg-yellow-50 hover:text-yellow-700 rounded-lg transition-colors active">Inicio</a>
+                    <a href="#" onclick="showPage('catalogo'); return false;" class="nav-link px-4 py-2 text-stone-600 font-semibold hover:bg-yellow-50 hover:text-yellow-700 rounded-lg transition-colors">Catálogo</a>
+                    <a href="#" onclick="showPage('nosotros'); return false;" class="nav-link px-4 py-2 text-stone-600 font-semibold hover:bg-yellow-50 hover:text-yellow-700 rounded-lg transition-colors">Sobre Nosotros</a>
+                    <a href="#" onclick="showPage('contacto'); return false;" class="nav-link px-4 py-2 text-stone-600 font-semibold hover:bg-yellow-50 hover:text-yellow-700 rounded-lg transition-colors">Contacto</a>
+                </nav>
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-stone-600 hover:bg-stone-100 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+             <div id="mobile-menu" class="hidden md:hidden mt-4">
+                <a href="#" onclick="showPage('inicio'); return false;" class="mobile-nav-link block px-4 py-2 text-stone-600 font-semibold hover:bg-yellow-50 rounded-lg active">Inicio</a>
+                <a href="#" onclick="showPage('catalogo'); return false;" class="mobile-nav-link block px-4 py-2 text-stone-600 font-semibold hover:bg-yellow-50 rounded-lg">Catálogo</a>
+                <a href="#" onclick="showPage('nosotros'); return false;" class="mobile-nav-link block px-4 py-2 text-stone-600 font-semibold hover:bg-yellow-50 rounded-lg">Sobre Nosotros</a>
+                <a href="#" onclick="showPage('contacto'); return false;" class="mobile-nav-link block px-4 py-2 text-stone-600 font-semibold hover:bg-yellow-50 rounded-lg">Contacto</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Página de Inicio -->
+        <div id="page-inicio" class="page-content active">
+            <section class="relative rounded-xl overflow-hidden h-96 mb-16 flex items-center justify-center card-shadow">
+                <!-- Contenedor para las imágenes del carrusel -->
+                <div id="hero-slider" class="absolute z-0 w-full h-full bg-black">
+                    <img src="https://i.postimg.cc/DygFGJvz/unnamed-2.jpg" alt="Bosque en otoño con clima frío" class="slider-image absolute w-full h-full object-cover object-center transition-opacity duration-1000 ease-in-out opacity-100">
+                    <img src="https://i.postimg.cc/4NcbGcXd/Gemini-Generated-Image-71726o71726o7172.png" alt="Bolsas de la marca MYRIENE" class="slider-image absolute w-full h-full object-cover object-center transition-opacity duration-1000 ease-in-out opacity-0">
+                    <img src="https://i.postimg.cc/L4T9rvbJ/Gemini-Generated-Image-70esa470esa470es.png" alt="Modelo con suéter de otoño" class="slider-image absolute w-full h-full object-cover object-center transition-opacity duration-1000 ease-in-out opacity-0">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <div class="relative z-10 text-center text-white p-8">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-4">Colección de Otoño</h2>
+                    <p class="text-lg md:text-xl mb-6 font-sans">Acurrúcate con estilo esta temporada.</p>
+                    <a href="#" onclick="showPage('catalogo'); return false;" class="bg-amber-700 hover:bg-amber-800 text-white font-bold py-3 px-8 rounded-lg text-lg transition-transform transform hover:scale-105 inline-block shadow-lg">Ver Catálogo</a>
+                </div>
+            </section>
+
+            <section class="mb-16">
+                <h3 class="text-3xl font-bold text-center mb-10 text-stone-800">Productos Destacados</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <!-- Producto 1 -->
+                    <div class="bg-white rounded-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 card-shadow">
+                        <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?q=80&w=1887&auto=format&fit=crop" alt="Suéter de lana" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold mb-2 text-stone-900">Suéter de Lana Merino</h4>
+                            <p class="text-stone-600 mb-4 font-sans">Calidez y suavidad incomparables para los días más fríos.</p>
+                            <span class="text-2xl font-bold text-amber-800">$89.99</span>
+                        </div>
+                    </div>
+                    <!-- Producto 2 -->
+                    <div class="bg-white rounded-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 card-shadow">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=1935&auto=format&fit=crop" alt="Bufanda de cachemira" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold mb-2 text-stone-900">Bufanda de Cachemira</h4>
+                            <p class="text-stone-600 mb-4 font-sans">El accesorio perfecto para complementar tu look otoñal.</p>
+                            <span class="text-2xl font-bold text-amber-800">$49.99</span>
+                        </div>
+                    </div>
+                    <!-- Producto 3 -->
+                    <div class="bg-white rounded-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 card-shadow">
+                        <img src="https://images.unsplash.com/photo-1620799140408-edc6d5603858?q=80&w=1974&auto=format&fit=crop" alt="Pantalones de pana" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold mb-2 text-stone-900">Pantalones de Pana</h4>
+                            <p class="text-stone-600 mb-4 font-sans">Comodidad y estilo retro para cualquier ocasión.</p>
+                            <span class="text-2xl font-bold text-amber-800">$75.00</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Página de Catálogo -->
+        <div id="page-catalogo" class="page-content">
+            <h2 class="text-3xl font-bold text-center mb-10 text-stone-800">Nuestro Catálogo</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Ejemplo de item del catálogo -->
+                <div class="bg-white rounded-lg overflow-hidden group card-shadow">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1542295669-383416431945?q=80&w=1887&auto=format&fit=crop" alt="Producto 1" class="w-full h-56 object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <button class="text-white border-2 border-white py-2 px-6 rounded-lg hover:bg-white hover:text-black transition-colors font-sans">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-stone-900 text-lg">Chamarra de Invierno</h3>
+                        <p class="text-stone-600 font-sans">$120.00</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg overflow-hidden group card-shadow">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=1887&auto=format&fit=crop" alt="Producto 2" class="w-full h-56 object-cover">
+                         <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <button class="text-white border-2 border-white py-2 px-6 rounded-lg hover:bg-white hover:text-black transition-colors font-sans">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-stone-900 text-lg">Tenis Casuales</h3>
+                        <p class="text-stone-600 font-sans">$95.00</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg overflow-hidden group card-shadow">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?q=80&w=1915&auto=format&fit=crop" alt="Producto 3" class="w-full h-56 object-cover">
+                         <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <button class="text-white border-2 border-white py-2 px-6 rounded-lg hover:bg-white hover:text-black transition-colors font-sans">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-stone-900 text-lg">Camiseta Básica</h3>
+                        <p class="text-stone-600 font-sans">$25.00</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg overflow-hidden group card-shadow">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?q=80&w=1935&auto=format&fit=crop" alt="Producto 4" class="w-full h-56 object-cover">
+                         <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <button class="text-white border-2 border-white py-2 px-6 rounded-lg hover:bg-white hover:text-black transition-colors font-sans">Ver Detalles</button>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-stone-900 text-lg">Jeans Clásicos</h3>
+                        <p class="text-stone-600 font-sans">$80.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página Sobre Nosotros -->
+        <div id="page-nosotros" class="page-content">
+            <h2 class="text-3xl font-bold text-center mb-10 text-stone-800">Nuestra Historia</h2>
+             <div class="max-w-4xl mx-auto bg-white p-8 rounded-lg card-shadow">
+                <img src="https://images.unsplash.com/photo-1524638431109-93d95c968f03?q=80&w=1887&auto=format&fit=crop" alt="Ropa en un taller de diseño" class="w-full h-auto rounded-lg mb-6">
+                <p class="text-stone-700 leading-relaxed mb-4 font-sans">
+                    Myriene nació de una idea sencilla pero poderosa: la elegancia no debe ser un lujo inalcanzable. En sus inicios, la marca ofrecía prendas básicas diseñadas para mujeres reales y prácticas que buscan verse bien sin complicaciones. Cada pieza fue creada con la intención de ser accesible, cómoda y versátil, sin sacrificar el estilo.
+                </p>
+                <p class="text-stone-700 leading-relaxed mb-4 font-sans">
+                    Detrás de Myriene hay una filosofía clara: la moda no solo se viste, se siente. Cada prenda representa una parte del día a día de la mujer moderna: la que trabaja, estudia, crea y sueña. Con cortes pensados para favorecer la figura y materiales suaves que acompañan cada movimiento, Myriene busca convertirse en una segunda piel, una aliada silenciosa que resalta la esencia de quien la lleva.
+                </p>
+                 <p class="text-stone-700 leading-relaxed mb-4 font-sans">
+                    Pero Myriene no se detiene ahí. A futuro, la visión es transformarse en una marca boutique, donde cada colección refleje la dedicación de manos artesanas y el cuidado en los detalles. La meta es unir la accesibilidad del presente con la exclusividad del mañana, creando una línea que evolucione junto a sus clientas, acompañándolas desde lo cotidiano hasta lo más especial.
+                </p>
+                <p class="text-stone-700 leading-relaxed font-sans">
+                    Myriene es el punto medio entre lo básico y lo sublime; una marca que comenzó con lo esencial, pero que sueña en grande. Una marca hecha para mujeres que saben que la verdadera elegancia reside en su forma de vivir, no solo en su forma de vestir.
+                </p>
+            </div>
+        </div>
+
+        <!-- Página de Contacto -->
+        <div id="page-contacto" class="page-content">
+            <h2 class="text-3xl font-bold text-center mb-10 text-stone-800">Ponte en Contacto</h2>
+             <div class="max-w-2xl mx-auto bg-white p-8 rounded-lg card-shadow">
+                <form>
+                    <div class="mb-4">
+                        <label for="name" class="block text-stone-700 font-semibold mb-2 font-sans">Nombre</label>
+                        <input type="text" id="name" name="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 font-sans" placeholder="Tu Nombre">
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-stone-700 font-semibold mb-2 font-sans">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 font-sans" placeholder="tu@email.com">
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-stone-700 font-semibold mb-2 font-sans">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 font-sans" placeholder="Escribe tu mensaje aquí..."></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="bg-amber-700 hover:bg-amber-800 text-white font-bold py-3 px-8 rounded-lg transition-colors font-sans">Enviar Mensaje</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-white border-t mt-16">
+        <div class="container mx-auto px-6 py-8 text-center text-stone-600">
+            <p class="font-sans">&copy; 2025 MYRIENE. Todos los derechos reservados.</p>
+            <p class="text-sm mt-2 font-sans">Diseño y Calidad en cada prenda.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica para el menú móvil
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Lógica para la navegación de página única (SPA)
+        function showPage(pageId) {
+            // Ocultar todas las páginas
+            const pages = document.querySelectorAll('.page-content');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+
+            // Mostrar la página seleccionada
+            const activePage = document.getElementById('page-' + pageId);
+            if (activePage) {
+                activePage.classList.add('active');
+            }
+
+            // Actualizar el estado activo en los enlaces de navegación del escritorio
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('onclick').includes(`'${pageId}'`)) {
+                    link.classList.add('active');
+                }
+            });
+
+            // Actualizar el estado activo en los enlaces de navegación móvil
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+            mobileNavLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('onclick').includes(`'${pageId}'`)) {
+                    link.classList.add('active');
+                }
+            });
+
+            // Ocultar el menú móvil después de hacer clic en un enlace
+            if (!mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+            }
+            
+            // Subir al inicio de la página
+            window.scrollTo(0, 0);
+        }
+
+        // Asegurarse de que la página de inicio se muestre al cargar
+        document.addEventListener('DOMContentLoaded', () => {
+            showPage('inicio');
+
+            // Lógica para el carrusel de imágenes de la sección principal
+            const sliderImages = document.querySelectorAll('.slider-image');
+            let currentImageIndex = 0;
+
+            if (sliderImages.length > 0) {
+                setInterval(() => {
+                    // Oculta la imagen actual
+                    sliderImages[currentImageIndex].classList.remove('opacity-100');
+                    sliderImages[currentImageIndex].classList.add('opacity-0');
+
+                    // Calcula el índice de la siguiente imagen
+                    currentImageIndex = (currentImageIndex + 1) % sliderImages.length;
+
+                    // Muestra la siguiente imagen
+                    sliderImages[currentImageIndex].classList.remove('opacity-0');
+                    sliderImages[currentImageIndex].classList.add('opacity-100');
+                }, 5000); // Cambia la imagen cada 5 segundos
+            }
+        });
+    </script>
+
+</body>
+</html>
+
